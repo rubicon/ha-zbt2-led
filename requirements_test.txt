@@ -4,6 +4,9 @@
 # homeassistant_hardware), at the versions that release's manifests require,
 # because the tests import ZHA's helpers.
 pytest-homeassistant-custom-component==0.13.375
+# habluetooth is pinned to that release's version: home-assistant-bluetooth only
+# asks for >=4.0, and 10.x drops recover_adapter, which the test plugin patches.
+habluetooth==7.1.2
 aiousbwatcher==1.1.2
 ha-silabs-firmware-client==0.4.0
 serialx==1.15.1
